@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class-project</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+           body html{
+            
+            font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+            background-color: #f3f4f3;
+            
+            
+
+        }
+
+        
+         
+        header{
+            background-image: linear-gradient(180.43deg, rgba(0,0,0,0.60)0%,rgba(0,0,0,0.80)100%), url("images/rocket.jpg");
+            width: 100%;
+            color: white;
+            font-size: 40px;
+            text-align: left;
+            background-repeat: no-repeat;
+            background-size: cover;
+            padding-bottom: 20rem;
+            padding-top: 200px;
+            
+            
+            
+            
+            
+        } 
+      
+           
+
+        
+        .up{
+            padding: 40px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 0;
+            margin-left: 70px;
+            
+        }
+        
+
+        .top{
+             width: 100%;
+             margin: 0 auto;
+             color: black;
+             position: fixed;
+             background-color: white;
+             border-bottom: 1px solid rgb(225, 218, 225);
+             justify-content: space-between;
+             align-items: center;
+             display: flex;
+             top: 0px;
+             left: 0px;
+           
+             
+             
+             
+            
+        }
+        
+
+        span {
+            border-bottom: 2px;
+            padding: 10px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 10px;
+            
+
+        }
+        
+            
+            
+         
+
+        ul {
+            display: flex;
+            list-style: none;
+            font-size: 20px;
+            font-weight: 200;
+            gap: 70px;
+            padding-left: 0;
+            
+           
+
+        }
+        ul a{
+            
+            text-decoration: none;
+            color: black;
+        }
+        img{
+            top: 0;
+           margin: 0px;
+           padding-left: 0px;
+           padding-right: 0;
+           display: flex;
+           gap: 0;
+        }
+       
+        
+        
+        .us{
+            border: solid 1px white;
+            background-color: white;
+            color: black;
+            width:180px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma,  Verdana, sans-serif;
+            height: 40px;
+            margin-top: 10px;
+            padding-top: 10px;
+            transition: background-color 1.3s, color 1s, padding 1s;
+            
+
+
+        }
+        .us:hover{
+            background-color: rgba(199, 188, 188, 0.815);
+            
+        }
+       
+        .midtext{
+            text-decoration: none;
+            margin-left: 100px;
+            line-height: normal;
+            letter-spacing: normal;
+            
+            
+        
+            
+            
+           
+            
+        }
+        p a{
+            text-decoration: none;
+            color: black;
+        }
+        span a{
+            text-decoration: none;
+            color: black;
+            font-weight: 800;
+            font-style: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+             ;
+            padding-left: 0px;
+        }
+        .box{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 50px;
+            margin-bottom: 150px;
+           
+        
+            
+            
+        }
+        .boxrow{
+            
+            border: solid 1px gray;
+            width: 500px;
+            text-align: center;
+            display: grid;
+            padding-bottom: 40px;
+            line-height: 50px;
+            
+            
+    
+
+        }
+
+        .pro{
+
+            text-align: center;
+            font-size: large;
+            font-weight: 500;
+            font: 2em sans-serif;
+            margin-top: 115px;
+            margin-bottom: 115px;
+
+           }
+
+        .item1{
+            align-items: center;
+        }
+           
+        .spacex{
+            display: block;
+        }
+       
+     
+
+         .singles{
+            margin-left: 140px;
+
+        }
+        .boxer{
+            margin-left: 45%;
+            position: relative;
+            top: -100px;
+            
+         
+        
+        }
+        .boxl{
+            margin-left: 30%;
+            position: relative;
+            top: -100px;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+         
+        
+        }
+        .inbox{
+            position: absolute;
+            text-align: left;
+            color: white;
+            top: 60px;
+            left: 50px;
+          
+
+            
+            
+        }
+
+        .jingles{
+            margin-left: 500px;
+        }
+
+        div h2{
+            font-weight: 700;
+            font-size: 34px;
+        }
+
+        div p{
+            font-weight: 300;
+            font-size: 21px;
+            line-height: 1.43;
+        }
+
+        .more{
+            border: solid 1px white;
+            background-color: white;
+            color: black;
+            width:180px;
+            text-align: center;
+            font-size: 18px;
+            font-family: 'Segoe UI', Tahoma,  Verdana, sans-serif;
+            height: 30px;
+            margin-top: 10px;
+            padding: 5px;
+            transition: background-color 1.3s, color 1s, padding 1s;
+
+
+        }
+        .more:hover{
+            background-color: rgba(199, 188, 188, 0.815);
+            
+            
+        }
+
+        div a{
+            text-decoration: none;
+            color: #000;
+        }
+        
+
+
+
+
+
+        .con2{
+            border: solid 1px white;
+            background-color: #814EBF;
+            color: white;
+            width:180px;
+            text-align: center;
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma,  Verdana, sans-serif;
+            height: 40px;
+            margin-left: 45%;
+            padding-top: 10px;
+            padding-bottom: 40px;
+            transition: background-color 1.3s, color 1s, padding 1s;
+
+
+        }
+        .con2:hover{
+            background-color: #5f19b5 ;
+            
+            
+        }
+        .long{
+            text-align: center;
+            font-size: large;
+            font-weight: 500;
+            font: 2em sans-serif;
+            text-align: left;
+            
+            
+            
+        }
+
+        .last{
+            background-color: #814EBF;
+            color: white;
+            display: flex;
+            padding: 60px 10%;
+            height: 300px;
+            justify-content: space-between;
+            align-items: center; 
+        }
+        section a {
+            text-decoration: none;
+            color: black;
+
+        }
+        
+        .sup{
+            
+            padding-top: 150px;
+            line-height: 1.5;
+
+        }
+
+        .footer{
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding-left: 100px;
+            height: 300px;
+            justify-content: space-between;
+            padding-right: auto;
+            text-decoration: none;
+            gap: 10px;
+
+        }
+
+        footer a {
+            text-decoration: none;
+            color: white;
+
+        }
+        .footend{
+            padding-right: 40px;
+            padding-bottom: 50px;
+        }
+
+        footer div{
+            color: #495057;
+        }
+        footer p{
+            color: white;;
+        }
+        
+
+
+
+    </style>
+</head>
+<body>
+
+
+    <header>
+      <nav>
+        <div class="top">
+           <section class="up">
+                <img src="images/icon.png" alt="rocketlogo" height="80px">
+            <span><a href="Rocketman-project.html">Rocketman</a></span>
+            </section>
+        <ul>
+
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="xeliai.com">XELIAI COURSES</a><li>
+        </ul>
+        </div>
+     </nav>
+   
+     <section class="midtext">
+        <div class="sup">
+     <h4>Supreme Rocket <br> Maintenance</h4>
+     <p>Your rocket is your $,1000,0000,0000 baby. We get that</p>
+     </div>
+      <p class="us"><a href="contact.html">CONTACT US</a></p>
+         </section>
+
+    </header>
+        
+    <section>
+    <h4 class="pro">Your rocket is valuable. Let the professionals work on it.</h4>
+
+
+    <div class="box">
+       <div class="boxrow item1">
+       <img src="images/random-thinking-3lyDYaYj3pQ-unsplash.jpg" alt="toy" height="400" width="500">
+       <div class="boxrow2"><h3>It's not a toy</h3> 
+       <p>Are you Elon Musk? i see you like space toys</p> 
+       <p><a href="services.html">VIEW SERVICES ></a></p>
+       </div>  
+    </div>
+
+      
+    <div class="boxrow item2">
+        <img src="images/tom-caillarec-rkYkxMnIAXo-unsplash.jpg" alt="" height="400" width="500">
+        <div class="boxrow2"><h3>Rockets are nice</h3>
+        <p>Take a look at this photo</p>
+        <p><a href="contact.html">CONTACT US ></a></p>
+        </div>
+    </div>
+</div>
+</section>
+<!-- large image -->
+<section >
+
+        <div>
+            <img class="singles" src="images/spacex-MEW1f-yu2KI-unsplash.jpg" alt="" height="475" width="750">
+            <div class="boxer"> <img src="images/milad-fakurian-mjwCvOJbDqk-unsplash.jpg" alt="" height="250" width="500">
+           <div class="inbox">
+             <h2>Self landing rocket</h2>
+              <p>Most amazing thing ever.. we can program this for you</p>
+               <p class="more"><a href="services.html">MORE DETAILS</a></p>
+
+            </div>
+         </div>
+
+
+     <div>
+       <img class="jingles" src="images/mike-strachwsky-8QbAZEZ0sGk-unsplash.jpg" alt="" height="475" width="750">
+          <div class="boxl"> <img src="images/milad-fakurian-mjwCvOJbDqk-unsplash.jpg" alt="" height="250" width="500">
+           <div class="inbox">
+            <h2>We'll clean your rocket </h2>
+             <p>this image has nothing to do with cleaning but it's clean still</p>
+               <p class="more"><a href="services.html">MORE DETAILS</a></p>
+
+         </div>
+         </div>
+
+
+        <div>
+          <img class="singles" src="images/terence-burke-WV7ZMt3RjsQ-unsplash.jpg" alt="" height="475" width="750">
+           <div class="boxer"> <img src="images/milad-fakurian-mjwCvOJbDqk-unsplash.jpg" alt="" height="250" width="500">
+            <div class="inbox">
+             <h2>Rockets are gas goupers</h2>
+              <p>if you think gas are expensive now.. <br> think about what tinubu's second term would look like</p>
+               <p class="more"><a href="services.html">MORE DETAILS</a></p>
+
+         </div>
+         </div>
+
+       
+
+         
+        
+      
+
+           <div>
+
+             <h4 class="pro">
+             We've also partnered with XeliAI Lab to maintain humanoid robotics.</h4>
+             <p class="pro con2"><a href="contact.html">CONTACT US</a></p>
+          
+             </div>
+
+</section>
+
+
+  <section>
+    <p class="pro">Our rockets were so clean they blinded over 1,000 people when they watched our launch. <br> Thanks Rocketman!
+    </p>
+          <p class="pro" style="font-size: 24px;" > — Totally not SpaceX 😉</p>
+  </section>
+
+  <section>
+    <div class="last">
+        <div>
+            <h2 class="long">We will take good care of your rocket.</h2> <br>
+            <p>We'll handle your rocket as if it's ours.
+           The standard at XeliAi Lab is higher than the 
+           average. <br>  We offer the best experience you can
+            get anywhere else.
+        </p>
+        </div>
+        
+    <div class="us"><a href="contact.html">CONTACT US</a></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer">
+        <div class="foot">
+        <div>Links</div>
+        <p><a href="pseudo.html">Services</a></p>
+       <p></p> <a href="contact.html">Contacts</a></p>
+        <p></p><a href="services.html">Wagtail Course</a></p>
+        </div>
+
+        <div class="foot">
+            <div>CONTACT US</div>
+            <p>conact us anytime</p>
+            <a href="hello@xeliai.com" style="text-decoration: none;">hello@xeliai.com</a>
+            <p>*All images <br>
+            <a href="unsplash.com" style="text-decoration: none;">unsplash.com</a></p>
+        </div>
+
+        <div class="foot">
+            <div>Hours</div>
+            <p>Monday-Friday</p>
+            <p> 9am - 5pm</p>
+        </div>
+        <div class="footend">  
+        <p>&copy; 2026 Rocketman project</p>
+         </div>
+    </div>
+  </footer>
+    
+</body>
+</html>
